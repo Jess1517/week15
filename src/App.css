@@ -1,0 +1,14 @@
+.myForm {
+  display: flex;
+  flex-direction: column;
+ width: 100%;
+  align-items: center;
+}
+
+.myTable {
+  display: flex;
+  flex-direction: column;
+ width: 100%;
+  align-items: center;
+  margin-top: 3em;
+}
